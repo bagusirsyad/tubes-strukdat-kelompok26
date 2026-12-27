@@ -9,10 +9,6 @@ Kelola kelas dan siswa, absensi, pencarian (BST), riwayat, laporan, undo, simpan
 ## Struktur data
 Doubly Linked List, Multi Linked List (Kelas, Siswa, Absensi), Binary Search Tree, Stack.
 
-## Cara menjalankan
-g++ -std=c++11 -o main.exe main.cpp struktur.cpp data.cpp fitur.cpp kelas.cpp utils.cpp
-.\main.exe
-
 ## Anggota
 109082500008/S1IF-13-04/Ewaldo Ardiansyah Widyadhana
 109082500218/S1IF-13-03/Azzam Askarillah
